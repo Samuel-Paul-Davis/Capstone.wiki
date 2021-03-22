@@ -1,0 +1,1 @@
+We will likely release the game as PC exclusive. The game will likely be best played with a controller, but porting to console is not feasible for this project. 
