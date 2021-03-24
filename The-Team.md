@@ -8,7 +8,7 @@ Planning to lead the design and art direction of the project, as well as work on
 
 
 ## Samuel - 
-
+Bachelor of Computer Science. Skilled mainly in programming, but I have some experience with designing. I have a fair amount of prior experience with using Unity and C# in general. Hoping to contribute to programming in this project.
 
 ## Erin -
 
