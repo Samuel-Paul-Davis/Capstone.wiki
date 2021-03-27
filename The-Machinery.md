@@ -5,18 +5,18 @@ Sometimes a diagram or flowchart can more quickly communicate mechanical ideas t
 Link these pages to and from relevant Trello cards in your team's board, so that team members working on tasks can refer easily to the documentation.
 
 # Table of Contents
- 1. [Controls]()
- 1. [Movement]()
-    - [Walking]()
-    - [Climbing]()
-    - [Running]()
-    - [Jumping]()
- 1. [Puzzle Interactions]()
-    - [Logic Puzzles]()
-    - [Physics Puzzles]()
- 1. [Water]()
-    - [Swimming?]()
-    - [Floating Objects]()
+ 1. [[Controls|The Machinery#controls]]
+ 1. [[Movement|The Machinery#movement]]
+    - [[Walking|The Machinery#walking]]
+    - [[Climbing|The Machinery#climbing]]
+    - [[Running|The Machinery#running]]
+    - [[Jumping|The Machinery#jumping]]
+ 1. [[Puzzle Interactions|The Machinery#puzzle-interactions]]
+    - [[Logic Puzzles|The Machinery#logic-puzzles]]
+    - [[Physics Puzzles|The Machinery#physics-puzzles]]
+ 1. [[Water|The Machinery#water]]
+    - [[Swimming?|The Machinery#swimming?]]
+    - [[Floating Objects|The Machinery#floating-objects]]
 
 # Controls
 
