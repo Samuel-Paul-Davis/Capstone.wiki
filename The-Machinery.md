@@ -3,3 +3,17 @@ Comprehensively detail these core mechanics and features of your game individual
 Present as a clearly and consistently formatted combination of images, diagrams and text.
 Sometimes a diagram or flowchart can more quickly communicate mechanical ideas than words alone. Consider also using Finite State Machines (FSMs) in these cases.
 Link these pages to and from relevant Trello cards in your team's board, so that team members working on tasks can refer easily to the documentation.
+
+# Controls
+
+# Movement
+## Walking
+
+## Climbing
+
+## Running
+
+## Jumping
+
+# Puzzles
+
