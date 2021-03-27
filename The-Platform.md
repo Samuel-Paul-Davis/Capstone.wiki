@@ -3,7 +3,7 @@ We will likely release the game as PC exclusive. The game will likely be best pl
 # Supported Platforms
  - PC
 
-# Supported Controls
+# Supported Control Schemes
  - DualShock 4
  - Xbox Controller
  - Keyboard/Mouse
