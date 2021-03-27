@@ -15,5 +15,15 @@ Link these pages to and from relevant Trello cards in your team's board, so that
 
 ## Jumping
 
-# Puzzles
+# Puzzle interactions
+
+## Logic Puzzles
+
+## Physics Puzzles
+
+# Water
+
+## Swimming?
+
+## Floating Objects
 
