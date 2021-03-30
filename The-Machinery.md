@@ -20,14 +20,40 @@ Link these pages to and from relevant Trello cards in your team's board, so that
 
 # Controls
 
-# Movement
+## Directional Keys
+
+Directional keys are relative to the player character and not the camera.
+
+W - Forward
+
+A - Left
+
+S - Back
+
+D - Right
+
 ## Walking
 
-## Climbing
+
+# Movement
+
+## Walking
+
+- Pressing the [[directional|the-machinery#walking]] allows the player to walk in that direction
 
 ## Running
 
+LShift + [[directional keys|The-Machinery#directional-keys]] keys to run in that direction
+
+## Climbing
+
+
+
 ## Jumping
+
+Space bar - jump
+
+Hold one of the [[directional keys|The-Machinery#directional-keys]] + space bar to jump in that direction
 
 # Puzzle interactions
 
@@ -35,9 +61,20 @@ Link these pages to and from relevant Trello cards in your team's board, so that
 
 ## Physics Puzzles
 
+While hovering the mouse pointer over a physics object, hold left click for the object to follow the mouse.
+
 # Water
 
-## Swimming?
+## Swimming
+
+- While in the water the player can swim using the directional keys (WASD)
+
+- The player cannot dive under water and can only swim on the surface
+
+- The player can climb out of the water, but only on ledges at the same height as the water.
 
 ## Floating Objects
 
+Certain objects float on top of the water allowing the player to use them as a platform to walk across. These objects include:
+- Wooden crates
+- Other
