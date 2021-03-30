@@ -39,7 +39,7 @@ D - Right
 
 ## Walking
 
-- Pressing the [[directional|the-machinery#walking]] allows the player to walk in that direction
+- Pressing the [[directional|the-machinery#walking-1]] allows the player to walk in that direction
 
 ## Running
 
