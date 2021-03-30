@@ -18,6 +18,10 @@ Link these pages to and from relevant Trello cards in your team's board, so that
     - [[Swimming?|The Machinery#swimming?]]
     - [[Floating Objects|The Machinery#floating-objects]]
 
+# Camera
+
+- The camera change dynamically as the player exits the frame.
+
 # Controls
 
 #### Directional Keys
@@ -41,6 +45,9 @@ D - Right
 - LShift + [[directional keys|the-machinery#directional-keys]]
 
 
+# Mouse
+
+
 # Movement
 
 ## Walking
@@ -55,8 +62,6 @@ D - Right
 - Creates a lot more sound than walking
 
 ## Climbing
-
-
 
 ## Jumping
 
