@@ -63,6 +63,19 @@ D - Right
 
 ## Climbing
 
+### Wall Climbing
+
+- Climbing up a wall
+
+### Ledge Climbing
+
+- Climbing up onto a higher floor
+
+### Ledge Sidle
+
+- Moving sideways across a narrow ledge
+
+
 ## Jumping
 
 Space bar - jump
