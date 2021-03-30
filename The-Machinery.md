@@ -20,7 +20,7 @@ Link these pages to and from relevant Trello cards in your team's board, so that
 
 # Controls
 
-## Directional Keys
+#### Directional Keys
 
 Directional keys are relative to the player character and not the camera.
 
@@ -32,18 +32,27 @@ S - Back
 
 D - Right
 
-## Walking
+#### [[Walking|the-machinery#walking-1]]
+
+- [[directional keys|the-machinery#directional-keys]]
+
+#### [[Running|the-machinery#running-1]]
+
+- LShift + [[directional keys|the-machinery#directional-keys]]
 
 
 # Movement
 
 ## Walking
 
-- Pressing the [[directional|the-machinery#walking-1]] allows the player to walk in that direction
+- Allows the player to slowly move in a direction
+- Creates less noise than running, but more noise than crouching
+- Slower than running but faster than crouching
 
 ## Running
 
-LShift + [[directional keys|The-Machinery#directional-keys]] keys to run in that direction
+- Allows the player to quickly move
+- Creates a lot more sound than walking
 
 ## Climbing
 
