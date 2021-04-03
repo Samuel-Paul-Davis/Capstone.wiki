@@ -6,4 +6,5 @@
 [[The Team|The Team]]<br>
 [[The Platform|The Platform]]<br>
 [[Brand Identity|Brand Identity]]<br>
+[[Policies and Procedures|Policies and Procedures]]<br>
 [[Schedule|Schedule]]
