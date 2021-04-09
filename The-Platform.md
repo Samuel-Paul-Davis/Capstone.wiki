@@ -9,4 +9,4 @@ We will likely release the game as PC exclusive. The game will likely be best pl
  - Keyboard/Mouse
 
 # Game Engine
- - Unity 2020.3
+ - Unity 2020.2.2
