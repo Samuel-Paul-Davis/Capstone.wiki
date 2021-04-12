@@ -1,4 +1,11 @@
- synopsis / back-story / characters / settings
+#The Narrative 
+synopsis / back-story / characters / settings
+
+
+# Table of Contents
+ 1. [[Protagonist|The Narrative#protagonist]]
+ 1. [[Other Characters|The Narrative#other_characters]]
+    - [[Enemies|The Narrative#enemies]]
 
 # Protagonist
 
