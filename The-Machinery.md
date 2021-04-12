@@ -105,3 +105,7 @@ While hovering the mouse pointer over a physics object, hold left click for the 
 Certain objects float on top of the water allowing the player to use them as a platform to walk across. These objects include:
 - Wooden crates
 - Other
+
+# Third-Party Packages
+
+- [TheFirstPerson Controller by boaheck](https://github.com/boaheck/TheFirstPerson)
