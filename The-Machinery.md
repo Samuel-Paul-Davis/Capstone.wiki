@@ -106,6 +106,14 @@ Certain objects float on top of the water allowing the player to use them as a p
 - Wooden crates
 - Other
 
+# Tools
+
+## Environment scanning device
+
+## Climbing kit
+
+## Flashlight
+
 # Third-Party Packages
 
 - [TheFirstPerson Controller by boaheck](https://github.com/boaheck/TheFirstPerson)
