@@ -4,7 +4,7 @@ synopsis / back-story / characters / settings
 
 # Table of Contents
  1. [[Protagonist|The Narrative#protagonist]]
- 1. [[Other Characters|The Narrative#other_characters]]
+ 1. [[Other Characters|The Narrative#other-characters]]
     - [[Enemies|The Narrative#enemies]]
 
 # Protagonist
