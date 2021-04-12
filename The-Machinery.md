@@ -112,6 +112,10 @@ Certain objects float on top of the water allowing the player to use them as a p
 
 ## Climbing kit
 
+### Rappel Line
+
+### Climbing hooks
+
 ## Flashlight
 
 # Third-Party Packages
