@@ -23,3 +23,4 @@ Computer Science student. Mainly skilled in programming languages such as C#, C+
 
 
 ## Max - 
+Bachelor of Animation student. Skilled in painting and drawing as well as other conept art skills such as framing, 3D modelling, photobashing and iterating. Contributing mainly to environment design and creating concept art pieces.
