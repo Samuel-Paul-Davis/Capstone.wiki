@@ -18,3 +18,8 @@ Bachelor of Computer Science. Skilled mainly in programming, but I have some exp
 
 ## Giovanni -
 Computer Science student. Mainly skilled in programming languages such as C#, C++ and Python. Have experience using both Unity and Unreal Engine. Will be focusing on programming for this project.
+
+## Faisal - 
+
+
+## Max - 
