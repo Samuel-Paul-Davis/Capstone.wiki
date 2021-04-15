@@ -10,7 +10,8 @@ Planning to lead the design and art direction of the project, as well as work on
 ## Samuel - 
 Bachelor of Computer Science. Skilled mainly in programming, but I have some experience with designing. I have a fair amount of prior experience with using Unity and C# in general. Hoping to contribute to programming in this project.
 
-## Erin -
+## Shi Jing (Erin) -
+Bachelor of Games and Interactivity student majoring in Animation. Mainly skilled in 2D art and UI Design, and occasionally dabbles in 3D modelling. Have had prior experience in programming and Unity before. Mainly contributing to character concepts and 3D Modelling. 
 
 
 ## Gavin - 
