@@ -13,8 +13,8 @@ Bachelor of Computer Science. Skilled mainly in programming, but I have some exp
 ## Erin -
 
 
-## Gav - 
-
+## Gavin - 
+Bachelor of Computer Science student majoring in Games Development. Started programming in 2011 and have been studying software development since 2015. Tries to understand programming via general abstractions and paradigms rather than specific languages, but comfortable coding in C, C++, C#; has used VB, SQL, PHP, JavaScript, Python, Ruby, and more. Has previous experience in web design and wiki administration. Learning Unity. Learning 3d modelling. Amateur writer (many moons ago). Looking to contribute to programming and UI implementation.
 
 ## Giovanni -
 Computer Science student. Mainly skilled in programming languages such as C#, C++ and Python. Have experience using both Unity and Unreal Engine. Will be focusing on programming for this project.
