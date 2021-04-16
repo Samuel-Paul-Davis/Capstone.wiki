@@ -22,7 +22,7 @@ Bachelor of Computer Science student majoring in Games Development. Started prog
 Computer Science student. Mainly skilled in programming languages such as C#, C++ and Python. Have experience using both Unity and Unreal Engine. Will be focusing on programming for this project.
 
 ## Faisal - 
-
+A double degree student in Games and Interactivity and Computer Science (majoring in Data Science). Mainly skilled in Graphic Design and UI, and I have a fair amount of prior experience in Unity, Programming with Python, and 3D Modeling. Hoping to contribute to UI in this project.
 
 ## Max - 
 Bachelor of Animation student. Skilled in painting and drawing as well as other conept art skills such as framing, 3D modelling, photobashing and iterating. Contributing mainly to environment design and creating concept art pieces.
