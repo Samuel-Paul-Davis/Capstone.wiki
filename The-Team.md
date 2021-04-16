@@ -5,6 +5,7 @@ Games and Interactivity student. Skills include games design, hard-surface 3D mo
 Planning to lead the design and art direction of the project, as well as work on 3D modelling, the world design, and graphic design. Hope to assist in programming.
 
 ## Adrian - 
+Bachelor of Games and Interactivity with a co-major in creative writing. Skilled primarily in narrative design, world building, level design, and gameplay design. Mainly contributing to the game narrative and world, and designing levels and puzzles.
 
 
 ## Samuel - 
