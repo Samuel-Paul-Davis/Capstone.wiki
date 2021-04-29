@@ -36,6 +36,8 @@ S - Back
 
 D - Right
 
+The left analog stick on controllers also moves the character.
+
 #### [[Walking|the-machinery#walking-1]]
 
 - [[directional keys|the-machinery#directional-keys]]
@@ -46,6 +48,7 @@ D - Right
 
 
 # Mouse
+The player makes use of a tool in-game that uses a cursor operated by the mouse or right analog stick to manipulate objects in the environment.
 
 
 # Movement
@@ -65,11 +68,12 @@ D - Right
 
 ### Wall Climbing
 
-- Climbing up a wall
+Certain walls can be climbed on.
+
 
 ### Ledge Climbing
 
-- Climbing up onto a higher floor
+Ledges can be grabbed, and the player can pull themselves up.
 
 ### Ledge Sidle
 
