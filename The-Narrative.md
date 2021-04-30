@@ -1,6 +1,3 @@
-# The Narrative
-
-
 # Backstory
 A distant planet has been identified as being habitable for the human race. Earth has dispatched a colony vessel to settle a population. Everyone on-board is under the effects of cryosleep, and are to be woken approximately a few weeks before arrival.
 
