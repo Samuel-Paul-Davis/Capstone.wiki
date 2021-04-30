@@ -16,7 +16,3 @@ However, sensors have detected strange seismic activity from within the planet, 
 The protagonist is an exoplanet field researcher who specialises in seismology. 
 - Silent protagonist
 - Face concealed (genderless)
-
-# Game Narrative
-
-
