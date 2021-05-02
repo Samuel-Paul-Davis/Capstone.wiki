@@ -7,5 +7,5 @@
 [[The Platform|The Platform]]<br>
 [[The Narrative|The Narrative]]<br>
 [[Policies and Procedures|Policies and Procedures]]<br>
-[[Schedule|Schedule]]
+[[Schedule|Schedule]] <br>
 [[Concept Art and Visuals|Concept Art and Visuals]]
