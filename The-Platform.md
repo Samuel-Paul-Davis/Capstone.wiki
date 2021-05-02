@@ -12,4 +12,4 @@ We will likely release the game as PC exclusive. The game will likely be best pl
 # Reasoning
 Overall, the main reasoning for having the Supported Platforms be aimed at PC is that one of the main features is reliant on using a mouse and cursor for interaction. This would mean that implementing controller support would require us to create an interaction system for the controllers to allow them to interact with the environment.
 
-There are also a lot more requirements when it comes to publishing a project onto consoles such as worrying about, such as the different publishing processes like joining the publishing programs for the respective consoles and then having to purchase the respective development-kits.
+There are also a lot more requirements when it comes to publishing a project onto consoles, such as worrying about the different publishing processes like joining the publishing programs for the respective consoles and then having to purchase the respective development-kits.
