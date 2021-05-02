@@ -36,10 +36,10 @@ Commence production of playable Alpha state
 * Protagonist model and rigging
 
 **Development**
-* 
+* Bug fixing
 
 **Narrative**
-*
+* 
 
 # Important Deadlines
 **Mar 28**: Pitch Document  
