@@ -40,7 +40,7 @@ Commence production of playable Alpha state
 * Bug fixing
 
 **Narrative**
-* 
+* Implementing narrative to levels 
 
 # Important Deadlines
 **Mar 28**: Pitch Document  
