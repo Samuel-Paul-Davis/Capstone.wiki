@@ -32,8 +32,6 @@ S - Back
 
 D - Right
 
-On controller, the left analog stick will move the character.
-
 # Mouse
 The player makes use of an in-game tool that uses a cursor operated by the mouse or right analog stick to manipulate objects in the environment.
 
