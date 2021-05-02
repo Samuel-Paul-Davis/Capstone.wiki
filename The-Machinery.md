@@ -14,13 +14,10 @@ Link these pages to and from relevant Trello cards in your team's board, so that
  1. [[Puzzle Interactions|The Machinery#puzzle-interactions]]
     - [[Logic Puzzles|The Machinery#logic-puzzles]]
     - [[Physics Puzzles|The Machinery#physics-puzzles]]
- 1. [[Water|The Machinery#water]]
-    - [[Swimming?|The Machinery#swimming?]]
-    - [[Floating Objects|The Machinery#floating-objects]]
 
 # Camera
 
-- The camera change dynamically as the player exits the frame.
+- The camera changes dynamically as the player exits the frame.
 
 # Controls
 
@@ -36,10 +33,10 @@ S - Back
 
 D - Right
 
-The left analog stick on controllers also moves the character.
+On controller, the left analog stick will move the character.
 
 # Mouse
-The player makes use of a tool in-game that uses a cursor operated by the mouse or right analog stick to manipulate objects in the environment.
+The player makes use of an in-game tool that uses a cursor operated by the mouse or right analog stick to manipulate objects in the environment.
 
 # Movement
 
@@ -71,33 +68,24 @@ Hold one of the [[directional keys|The-Machinery#directional-keys]] + space bar 
 
 * Moving objects around to create or reveal an access point.
 
-# Water
+# **TBD**
 
-## Swimming
+* ## Water Puzzles
+* * Raising, lowering, and rerouting water to reveal or power sections of the puzzle or map.
 
-- While in the water the player can swim using the directional keys (WASD)
+* ## Floating Objects
 
-- The player cannot dive under water and can only swim on the surface
-
-- The player can climb out of the water, but only on ledges at the same height as the water.
-
-## Floating Objects
-
-Certain objects float on top of the water allowing the player to use them as a platform to walk across. These objects include:
-- Wooden crates
-- Other
+* Certain objects float on top of the water allowing the player to use them as a platform to walk across. These objects include:
+* - Wooden crates
+* - Other
 
 # Tools
 
-## Environment scanning device
-
-## Climbing kit
-
-### Rappel Line
-
-### Climbing hooks
+## The Hover Tool
+* This tool gives the player the ability to move objects around without the player character physically being in contact with them.
 
 ## Flashlight
+* The flashlight will face wherever the player is facing.
 
 # Third-Party Packages
 
