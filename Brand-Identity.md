@@ -9,4 +9,3 @@ The ultimate goal of Expedition 14 is to uncover the reason behind erratic seism
 **Present an overview of your target demographic**
 +15 years old, from all genders from any cultural backgrounds. 
 
-Substantiate your claim with reference to government, industry or academically-sourced statistics.
