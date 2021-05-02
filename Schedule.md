@@ -9,7 +9,6 @@
 * Design language for architectural style
 * Protagonist design concept art
 * Protagonist turnarounds 
-* UI design
 
 **Development**
 * Mouse interaction system 
@@ -18,6 +17,7 @@
 * Scene/level loading system
 * Menu and UI functionality
 * Scanner/flashlight tool
+* UI design
 
 **Narrative**
 * Overarching story
@@ -37,6 +37,7 @@ Commence production of playable Alpha state
 
 **Development**
 * Mechanical systems functional
+* UI functional
 * Bug fixing
 
 **Narrative**
