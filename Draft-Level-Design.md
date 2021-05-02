@@ -1,0 +1,1 @@
+These are early design ideas for the demo level and areas of it. 
