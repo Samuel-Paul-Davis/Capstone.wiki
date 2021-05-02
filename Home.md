@@ -14,6 +14,8 @@ Explore another world and discover the reasons behind seismic activity.
     - [Puzzle interactions]()
         - [Logic Puzzles]()
         - [Physics Puzzles]()
+ 1. [Draft Level Design](https://github.com/Samuel-Paul-Davis/Capstone/wiki/Draft-Level-Design)
+ 1. [Concept Art and Visuals](https://github.com/Samuel-Paul-Davis/Capstone/wiki/Concept-Art-and-Visuals)
  1. [The Narrative](https://github.com/Samuel-Paul-Davis/Capstone/wiki/The-Narrative)
  1. [The Platform](https://github.com/Samuel-Paul-Davis/Capstone/wiki/The-Platform)
     - [Supported Platforms](https://github.com/Samuel-Paul-Davis/Capstone/wiki/The-Platform#supported-platforms)
