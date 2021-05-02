@@ -38,47 +38,14 @@ D - Right
 
 The left analog stick on controllers also moves the character.
 
-#### [[Walking|the-machinery#walking-1]]
-
-- [[directional keys|the-machinery#directional-keys]]
-
-#### [[Running|the-machinery#running-1]]
-
-- LShift + [[directional keys|the-machinery#directional-keys]]
-
-
 # Mouse
 The player makes use of a tool in-game that uses a cursor operated by the mouse or right analog stick to manipulate objects in the environment.
 
-
 # Movement
-
-## Walking
-
-- Allows the player to slowly move in a direction
-- Creates less noise than running, but more noise than crouching
-- Slower than running but faster than crouching
-
-## Running
-
-- Allows the player to quickly move
-- Creates a lot more sound than walking
 
 ## Climbing
 
-### Wall Climbing
-
-Certain walls can be climbed on.
-
-
-### Ledge Climbing
-
-Ledges can be grabbed, and the player can pull themselves up.
-
-### Ledge Sidle
-
-- Moving sideways across a narrow ledge
-
+Most walls will be able to be climbed up by some margin. The player will also be able to grab ledges and pull themselves up if applicable.
 
 ## Jumping
 
@@ -90,9 +57,19 @@ Hold one of the [[directional keys|The-Machinery#directional-keys]] + space bar 
 
 ## Logic Puzzles
 
+* Currents activated via pressure plate or lever.
+
+* Symbol and colour memorisation and input.
+
+* Rotating objects to create an image or a pattern.
+
 ## Physics Puzzles
 
-While hovering the mouse pointer over a physics object, hold left click for the object to follow the mouse.
+* While hovering the mouse pointer over a physics object, hold left click for the object to follow the mouse.
+
+* Move objects around by pushing or pulling when in contact with the player character.
+
+* Moving objects around to create or reveal an access point.
 
 # Water
 
