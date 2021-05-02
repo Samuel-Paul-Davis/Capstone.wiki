@@ -1,4 +1,4 @@
-# EXPEDITION 14
+![Expedition 14](https://cdn.discordapp.com/attachments/817203460134928404/838351199388434442/Exp_1.1.png)
 EXPEDITION 14 is a final-year capstone project being developed by 8 students at Swinburne University. <br>
 Explore another world and discover the reasons behind seismic activity.
 
