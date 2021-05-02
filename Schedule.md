@@ -1,4 +1,7 @@
-# Mar - Apr
+# March - Apr
+* Mechanics design
+* Puzzle design
+* Narrative 
 
 # April - May
 **Environment and Character Design**
