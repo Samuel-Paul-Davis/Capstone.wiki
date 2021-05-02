@@ -36,6 +36,7 @@ Commence production of playable Alpha state
 * Protagonist model and rigging
 
 **Development**
+* Mechanical systems functional
 * Bug fixing
 
 **Narrative**
