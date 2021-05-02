@@ -1,14 +1,45 @@
-Detailed schedule broken down into tasks, milestones, deliverables and dependencies across the remaining weeks of Semester
+# Mar - Apr
 
-# 28th May
+# April - May
+**Environment and Character Design**
+* Environmental concept art for demo
+* Design language for architectural style
+* Protagonist design concept art
+* Protagonist turnarounds 
+* UI design
 
-## Pitch Document
+**Development**
+* Mouse interaction system 
+* Climbing system
+* Puzzle system
+* Scene/level loading system
+* Menu and UI functionality
+* Scanner/flashlight tool
 
-# 2nd May
-## Design Documentation
+**Narrative**
+* Overarching story
+* Walkthrough storyboards
 
-# 6th June
-## Game Production
-## Self Assessment
-## Folio Presentation
-## Peer Review
+# May - June
+Commence production of playable Alpha state
+
+**Environment and Character Design**
+* Playground scenes
+* Environment blockouts for demo
+* Basic terrains
+* Basic prop models
+* Scanner model
+* Alien model
+* Protagonist model and rigging
+
+**Development**
+* 
+
+**Narrative**
+*
+
+# Important Deadlines
+**Mar 28**: Pitch Document  
+**May 2**: Design Document   
+**Jun 6**: Game Production, Self Assessment, Folio Presentation, Peer Review   
+
