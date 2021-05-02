@@ -9,7 +9,6 @@ Link these pages to and from relevant Trello cards in your team's board, so that
  1. [[Movement|The Machinery#movement]]
     - [[Walking|The Machinery#walking]]
     - [[Climbing|The Machinery#climbing]]
-    - [[Running|The Machinery#running]]
     - [[Jumping|The Machinery#jumping]]
  1. [[Puzzle Interactions|The Machinery#puzzle-interactions]]
     - [[Logic Puzzles|The Machinery#logic-puzzles]]
