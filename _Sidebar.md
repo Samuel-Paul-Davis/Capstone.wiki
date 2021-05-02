@@ -5,7 +5,8 @@
 
 [[The Team|The Team]]<br>
 [[The Platform|The Platform]]<br>
+[[Concept Art and Visuals|Concept Art and Visuals]] <br>
+[[Draft Level Design|Draft Level Design]] <br>
 [[The Narrative|The Narrative]]<br>
 [[Policies and Procedures|Policies and Procedures]]<br>
-[[Schedule|Schedule]] <br>
-[[Concept Art and Visuals|Concept Art and Visuals]]
+[[Schedule|Schedule]]
