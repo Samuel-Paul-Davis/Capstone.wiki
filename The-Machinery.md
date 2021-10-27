@@ -16,7 +16,7 @@ Link these pages to and from relevant Trello cards in your team's board, so that
 
 # Camera
 
-- The camera changes dynamically as the player exits the frame.
+- The camera is set in an isometric view.
 
 # Controls
 
