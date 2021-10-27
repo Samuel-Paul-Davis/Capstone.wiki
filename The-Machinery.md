@@ -37,10 +37,6 @@ The player makes use of an in-game tool that uses a cursor operated by the mouse
 
 # Movement
 
-## Climbing
-
-Most walls will be able to be climbed up by some margin. The player will also be able to grab ledges and pull themselves up if applicable.
-
 ## Jumping
 
 Space bar - jump
@@ -81,8 +77,8 @@ Hold one of the [[directional keys|The-Machinery#directional-keys]] + space bar 
 ## The Hover Tool
 * This tool gives the player the ability to move objects around without the player character physically being in contact with them.
 
-## Flashlight
-* The flashlight will face wherever the player is facing.
+## Scanner
+* The scanner highlights objects in a sphere around the player that can be moved mouse tool.
 
 # Third-Party Packages
 
